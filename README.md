@@ -4,7 +4,7 @@
 
 
 ## Objective
-The goal of this project is to analyze the sales data of Monday Coffee, a company that has been selling its products online since January 2023, and to recommend the top three major cities in India for opening new coffee shop locations based on consumer demand and sales performance.
+The goal of this project is to analyze the sales data of Monday Coffee, a company that has been selling its products online since January 2023, and to identify the top three major cities in India for opening new coffee shop locations based on consumer demand and sales performance.
 
 ## Project Objectives
 1. **Coffee Consumers Count**  
@@ -39,7 +39,7 @@ The goal of this project is to analyze the sales data of Monday Coffee, a compan
     
 
 ## Key Findings & Insights
-After analyzing the data, the recommended top three cities for new store openings are:
+After analyzing the data, the identified top three cities for expansion are:
 
 **City 1: Pune**  
 1. Average rent per customer is very low.  
@@ -57,4 +57,3 @@ After analyzing the data, the recommended top three cities for new store opening
 3. Average sales per customer is better at 11.6k.
 
 ---
-Data-driven analysis to identify the top 3 Indian cities for Monday Coffee’s expansion. Evaluated sales, customers, profitability, and market potential  to provide actionable insights for strategic decision-making.
